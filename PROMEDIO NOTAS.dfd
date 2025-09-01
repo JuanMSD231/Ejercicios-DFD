@@ -1,0 +1,41 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+25
+"Ingrese la Primera Nota"
+5
+1
+1
+a
+4
+1
+25
+"Ingrese la Segunda Nota"
+5
+1
+1
+b
+4
+1
+25
+"Ingrese la Tercera Nota"
+5
+1
+1
+c
+6
+1
+4
+prom
+9
+(a+b+c)/3
+4
+1
+32
+"El promedio de notas es ", prom
+1

@@ -1,0 +1,29 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+94
+"Este es un programa para hallar el area de un circulo por favor ingrese el radio del circulo"
+5
+1
+1
+r
+6
+2
+2
+pi
+6
+3.1416
+4
+area
+8
+(r^2)*pi
+4
+1
+72
+"El area del circulo con radio de ", r, " es de ", area, "cms cuadrados"
+1
